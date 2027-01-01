@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="220dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="8dp"
+        android:contentDescription="Logo del restaurante"
+        android:scaleType="fitCenter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/logo_restaurant" />
+
+    <ImageView
+        android:id="@+id/ivPastel"
+        android:layout_width="130dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="24dp"
+        android:contentDescription="Pastel de Choclo"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivLogo"
+        app:srcCompat="@drawable/pastel_choclo" />
+
+    <TextView
+        android:id="@+id/tvNombrePastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Pastel de Choclo"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/ivPastel"
+        app:layout_constraintTop_toTopOf="@id/ivPastel" />
+
+    <TextView
+        android:id="@+id/tvLblCantPastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="12dp"
+        android:text="Cant."
+        android:textSize="14sp"
+        app:layout_constraintStart_toEndOf="@id/ivPastel"
+        app:layout_constraintTop_toBottomOf="@id/tvNombrePastel" />
+
+    <EditText
+        android:id="@+id/etCantPastel"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:inputType="number"
+        android:minHeight="48dp"
+        android:text="0"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvLblCantPastel"
+        app:layout_constraintStart_toEndOf="@id/tvLblCantPastel" />
+
+    <TextView
+        android:id="@+id/tvSubtotalPastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:text="$0"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/ivPastel"
+        app:layout_constraintTop_toBottomOf="@id/etCantPastel" />
+
+    <ImageView
+        android:id="@+id/ivCazuela"
+        android:layout_width="130dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="28dp"
+        android:contentDescription="Cazuela"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivPastel"
+        app:srcCompat="@drawable/cazuela" />
+
+    <TextView
+        android:id="@+id/tvNombreCazuela"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Cazuela"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/ivCazuela"
+        app:layout_constraintTop_toTopOf="@id/ivCazuela" />
+
+    <TextView
+        android:id="@+id/tvLblCantCazuela"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="12dp"
+        android:text="Cant."
+        android:textSize="14sp"
+        app:layout_constraintStart_toEndOf="@id/ivCazuela"
+        app:layout_constraintTop_toBottomOf="@id/tvNombreCazuela" />
+
+    <EditText
+        android:id="@+id/etCantCazuela"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:inputType="number"
+        android:minHeight="48dp"
+        android:text="0"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvLblCantCazuela"
+        app:layout_constraintStart_toEndOf="@id/tvLblCantCazuela" />
+
+    <TextView
+        android:id="@+id/tvSubtotalCazuela"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:text="$0"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/ivCazuela"
+        app:layout_constraintTop_toBottomOf="@id/etCantCazuela" />
+
+    <TextView
+        android:id="@+id/tvLblComida"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Comida"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tvLblPropina"
+        app:layout_constraintEnd_toEndOf="@id/tvLblPropina" />
+
+    <TextView
+        android:id="@+id/tvTotalComida"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:text="$0"
+        android:textSize="18sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvLblComida"
+        app:layout_constraintStart_toEndOf="@id/tvLblComida" />
+
+    <Switch
+        android:id="@+id/swPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        app:layout_constraintBottom_toBottomOf="@id/tvLblPropina"
+        app:layout_constraintEnd_toStartOf="@id/tvLblPropina"
+        app:layout_constraintTop_toTopOf="@id/tvLblPropina" />
+
+    <TextView
+        android:id="@+id/tvLblPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Propina"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tvLblTotal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.4"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTotalPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:text="$0"
+        android:textSize="18sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvLblPropina"
+        app:layout_constraintStart_toEndOf="@id/tvLblPropina" />
+
+    <TextView
+        android:id="@+id/tvLblTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="TOTAL"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/tvLblPropina" />
+
+    <TextView
+        android:id="@+id/tvTotalFinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:text="$0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvLblTotal"
+        app:layout_constraintStart_toEndOf="@id/tvLblTotal" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
